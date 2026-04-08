@@ -1,0 +1,28 @@
+export interface GrowthRecord {
+  id: string;
+  date: string;
+  note: string;
+  imageUrl?: string;
+}
+
+export interface Plant {
+  id: string;
+  name: string;
+  species: string;
+  wateringInterval: number; // in days
+  sunlight: 'Low' | 'Medium' | 'High';
+  lastWatered: string;
+  bloomDate?: string;
+  imageUrl: string;
+  growthRecords: GrowthRecord[];
+  createdAt: string;
+}
+
+export interface CommunityPost {
+  id: string;
+  author: string;
+  content: string;
+  imageUrl?: string;
+  likes: number;
+  createdAt: string;
+}
